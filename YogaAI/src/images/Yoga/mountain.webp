@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5fff5"/>
+  <text x="200" y="140" font-family="Arial, sans-serif" font-size="24" fill="#667eea" text-anchor="middle">Parvatasana</text>
+  <text x="200" y="170" font-family="Arial, sans-serif" font-size="14" fill="#999" text-anchor="middle">Mountain Pose</text>
+  <path d="M150 260 L200 180 L250 260" fill="none" stroke="#764ba2" stroke-width="3"/>
+  <circle cx="200" cy="165" r="15" fill="none" stroke="#764ba2" stroke-width="3"/>
+</svg>

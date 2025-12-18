@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#fff5f5"/>
+  <text x="200" y="140" font-family="Arial, sans-serif" font-size="24" fill="#667eea" text-anchor="middle">Vrikshasana</text>
+  <text x="200" y="170" font-family="Arial, sans-serif" font-size="14" fill="#999" text-anchor="middle">Tree Pose</text>
+  <line x1="200" y1="200" x2="200" y2="260" stroke="#764ba2" stroke-width="3"/>
+  <circle cx="200" cy="185" r="15" fill="none" stroke="#764ba2" stroke-width="3"/>
+  <path d="M180 220 L200 200 L220 220" fill="none" stroke="#764ba2" stroke-width="3"/>
+</svg>
